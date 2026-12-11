@@ -362,3 +362,24 @@ document.querySelectorAll(".project-disclosure").forEach((details) => {
     img.addEventListener("load", () => { if (animation) settle(); });
   });
 });
+
+// Keep the compact navigation in sync with the section being read.
+(() => {
+  const links = [...document.querySelectorAll('.primary-nav a[href^="#"]')];
+  const sections = [...document.querySelectorAll('main > section[id]')];
+  let scheduled = false;
+  function updateCurrentSection() {
+    scheduled = false;
+    const current = sections.filter(section => section.getBoundingClientRect().top <= 160).at(-1);
+    const id = current?.id;
+    const group = ({ hero: null, about: 'about', skills: 'skills', projects: 'projects', experience: 'experience', resume: 'experience', involvement: 'experience', testimonials: 'experience', goals: 'contact', contact: 'contact' })[id];
+    links.forEach(link => {
+      if (link.hash === `#${group}`) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', () => {
+    if (!scheduled) { scheduled = true; requestAnimationFrame(updateCurrentSection); }
+  }, { passive: true });
+  updateCurrentSection();
+})();

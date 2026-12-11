@@ -1,0 +1,9 @@
+[build]
+  command = "python3 tools/build.py && python3 tools/check.py && python3 tools/publish.py"
+  publish = "dist"
+
+[[headers]]
+  for = "/anar_gantulga_resume.pdf"
+  [headers.values]
+    Content-Type = "application/pdf"
+    Content-Disposition = 'attachment; filename="anar_gantulga_resume.pdf"'

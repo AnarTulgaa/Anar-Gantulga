@@ -1,0 +1,344 @@
+{
+  "resume": {
+    "RESUME_GOOGLE_DOCS_URL": "",
+    "localPdf": "anar_gantulga_resume.pdf"
+  },
+  "contact": {
+    "email": "anargantulga984@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/anar-gantulga-565928342/",
+    "portfolio": "https://anargantulga.netlify.app/",
+    "github": "https://github.com/AnarTulgaa",
+    "location": "Orem, Utah, United States",
+    "photo": "pro2 pic.jpg"
+  },
+  "projects": [
+    {
+      "title": "HopeWork Coaching",
+      "category": "Project Management / Operational Execution",
+      "organization": "Utah Valley University — e2i",
+      "status": "Completed",
+      "bottomLine": "Led the delivery of a client-facing coaching platform, completing the project five weeks ahead of its projected deadline.",
+      "role": "Project Manager responsible for leading a four-person cross-functional team, managing project scope, allocating resources, coordinating deliverables, and maintaining stakeholder communication.",
+      "approach": "Structured execution around clear deliverables, task priorities, resource requirements, and dependencies. Maintained alignment between client expectations and technical execution through regular communication and progress monitoring.",
+      "outcome": "Delivered a project with a planned scope of 145 labor hours five weeks ahead of schedule. Formally closed in early December 2026.",
+      "metrics": [
+        [
+          "5 weeks",
+          "Ahead of schedule"
+        ],
+        [
+          "145",
+          "Planned labor hours"
+        ],
+        [
+          "4",
+          "Team members"
+        ]
+      ],
+      "skills": [
+        "Project delivery",
+        "Resource allocation",
+        "Stakeholder communication"
+      ],
+      "teamSize": 4,
+      "diagram": [
+        "Scope & dependencies",
+        "Team execution",
+        "Delivery · 5 weeks early"
+      ],
+      "image": null,
+      "visualNeeded": "Approved website screenshot, project documentation, or actual timeline"
+    },
+    {
+      "title": "Sarah’s Cookie Club",
+      "category": "Strategic Consulting / Senior Project Management",
+      "organization": "Utah Valley University — e2i",
+      "status": "Scope Approved",
+      "bottomLine": "Supported a small business through strategic consultation, structured project planning, and the development of approved project requirements.",
+      "role": "Senior Project Manager overseeing project scoping, stakeholder alignment, consultation preparation, and deliverable approval.",
+      "approach": "Translated business objectives into deliverables, success criteria, implementation requirements, and risk considerations. Identified additional growth opportunities while maintaining alignment with the approved scope.",
+      "outcome": "Secured approval of project deliverables, success criteria, implementation requirements, and supporting project documentation.",
+      "metrics": [],
+      "skills": [
+        "Strategic consultation",
+        "Scope management",
+        "Stakeholder alignment",
+        "Project governance"
+      ],
+      "teamSize": null,
+      "diagram": [
+        "Business objectives",
+        "Requirements & risks",
+        "Approved scope"
+      ],
+      "image": null,
+      "visualNeeded": "Approved charter, presentation, workbook, or anonymized documentation"
+    },
+    {
+      "title": "UNESCO O-Joven Observatory",
+      "category": "International Collaboration / Product Development",
+      "organization": "Utah Valley University — FinTech Center",
+      "status": "In Development",
+      "bottomLine": "Contribute to the development of a digital observatory supporting access to education and employment information for young people.",
+      "role": "Product builder and developer contributing to software requirements, data structure assessment, technical planning, and collaboration with international stakeholders.",
+      "approach": "Evaluate how education and employment datasets translate into practical software requirements. Identify data availability, classification, and structural considerations affecting reliability and usefulness.",
+      "outcome": "Contributed to requirements clarification and product development supporting SDG 4 — Quality Education and SDG 8 — Decent Work and Economic Growth.",
+      "metrics": [],
+      "skills": [
+        "Requirements analysis",
+        "Data assessment",
+        "International collaboration"
+      ],
+      "teamSize": null,
+      "diagram": [
+        "Education & employment data",
+        "Structure & requirements",
+        "SDG 4 · SDG 8"
+      ],
+      "image": null,
+      "visualNeeded": "Approved observatory screenshot, framework, or non-confidential documentation"
+    },
+    {
+      "title": "NoMadX Logistics",
+      "category": "Supply Chain / Logistics Technology / Entrepreneurship",
+      "organization": "FinTech Center / Entrepreneurial Product Development",
+      "status": "In Development",
+      "bottomLine": "Developing a digital freight marketplace designed to address operational inefficiencies in Mongolia and Central Asia’s transportation industry.",
+      "role": "Founder and Project Manager contributing to product strategy, business requirements, logistics workflows, and development coordination.",
+      "approach": "Designed a centralized freight management workflow addressing fragmented communication and limited shipment visibility. Prioritized freight matching, load assignment, shipment status management, and operational coordination.",
+      "outcome": "Defined an MVP for administrators, shippers, and drivers. Established structured workflows for load creation, assignment, transportation management, and completion.",
+      "metrics": [
+        [
+          "3",
+          "Core user roles"
+        ]
+      ],
+      "skills": [
+        "Logistics workflows",
+        "Product strategy",
+        "Business requirements",
+        "MVP development"
+      ],
+      "teamSize": null,
+      "diagram": [
+        "Shipper · create load",
+        "Administrator · assign",
+        "Driver · transport & complete"
+      ],
+      "image": null,
+      "visualNeeded": "Actual prototype or approved application screenshot"
+    },
+    {
+      "title": "Snow College IT Service Operations",
+      "category": "Process Improvement / Service Operations",
+      "organization": "Snow College — IT Department",
+      "status": "Completed",
+      "bottomLine": "Supported campus technology operations while improving service request tracking, prioritization, and response efficiency.",
+      "role": "IT Helpdesk Assistant responsible for technical support, issue resolution, and service request management.",
+      "approach": "Improved organization and prioritization of incoming technical requests to increase workflow visibility and reduce service delays.",
+      "outcome": "Contributed to a 20% reduction in average response time, as reported in the supplied resume information.",
+      "metrics": [
+        [
+          "20%",
+          "Reduction in average response time"
+        ]
+      ],
+      "verification": "Resume-reported metric; pending final verification before publication.",
+      "skills": [
+        "Process improvement",
+        "Request prioritization",
+        "Technical support"
+      ],
+      "teamSize": null,
+      "diagram": [
+        "Incoming requests",
+        "Track & prioritize",
+        "Resolve & support"
+      ],
+      "image": null,
+      "visualNeeded": "Approved anonymized service documentation or dashboard"
+    }
+  ],
+  "experience": [
+    {
+      "organization": "Utah Valley University — e2i",
+      "location": "Orem, Utah",
+      "roles": [
+        [
+          "Senior Project Manager",
+          "November 2026 – Present",
+          [
+            "Oversee client-facing projects, resource allocation, scope management, and cross-functional teams.",
+            "Sarah’s Cookie Club: Led strategic consultation and secured approval of project deliverables, success criteria, and implementation requirements.",
+            "Review project charters, effort estimates, and risk assessments for alignment with client objectives."
+          ]
+        ],
+        [
+          "Project Manager",
+          "May 2026 – December 2026",
+          [
+            "HopeWork Coaching: Led a four-person cross-functional team to deliver a project with a planned scope of 145 labor hours five weeks ahead of schedule.",
+            "Randon Aviation: Oversaw a 200-hour project plan, coordinating payment integration, user permissions, quality assurance, and release preparation.",
+            "Managed schedules, resource allocation, stakeholder communications, and delivery risks."
+          ]
+        ],
+        [
+          "Web Developer",
+          "February 2026 – May 2026",
+          [
+            "Developed and deployed a responsive client-facing website, managing service integrations and production deployment."
+          ]
+        ]
+      ],
+      "note": "Senior responsibilities began in November while HopeWork Coaching continued through formal closure in early December 2026."
+    },
+    {
+      "organization": "Utah Valley University — Finance & Economics",
+      "location": "Orem, Utah",
+      "roles": [
+        [
+          "FinTech Assistant",
+          "February 2026 – Present",
+          [
+            "Develop a digital freight marketplace for Mongolia and Central Asia, focusing on freight matching, shipment visibility, and logistics process optimization.",
+            "UNESCO O-Joven Observatory: Collaborate with international stakeholders on an education and employment observatory supporting SDGs 4 and 8; contribute to software requirements and product development.",
+            "Conduct market research, evaluate operational inefficiencies, and translate business requirements into scalable technology solutions."
+          ]
+        ]
+      ]
+    },
+    {
+      "organization": "Osso Corporation",
+      "location": "Los Angeles, California",
+      "roles": [
+        [
+          "IT Support Specialist (Intern)",
+          "September 2025 – December 2025",
+          [
+            "Supported technology systems within a trucking and transportation company, resolving technical issues to minimize operational disruptions and maintain business continuity."
+          ]
+        ]
+      ]
+    },
+    {
+      "organization": "Snow College",
+      "location": "Ephraim, Utah",
+      "roles": [
+        [
+          "Teaching Assistant — Programming & Web Development",
+          "September 2024 – December 2024",
+          [
+            "Supported 30+ students in programming and technical problem-solving, contributing to an approximately 25% increase in average assignment scores."
+          ]
+        ],
+        [
+          "IT Helpdesk Assistant",
+          "September 2023 – May 2025",
+          [
+            "Improved service request tracking and prioritization, contributing to a resume-reported 20% reduction in average response time (pending final verification).",
+            "Resolved technical issues and supported campus technology operations."
+          ]
+        ]
+      ]
+    },
+    {
+      "organization": "City Oil LLC",
+      "location": "Ulaanbaatar, Mongolia",
+      "roles": [
+        [
+          "Front-End Developer (Intern)",
+          "May 2023 – July 2023",
+          [
+            "Contributed to responsive website development, aligning technical implementation with business and customer requirements."
+          ]
+        ]
+      ]
+    }
+  ],
+  "skills": {
+    "Operations & Supply Chain": [
+      "Production Planning & Scheduling",
+      "Demand Forecasting",
+      "Capacity Planning",
+      "Inventory Management",
+      "Logistics Analysis",
+      "Process Improvement"
+    ],
+    "Business & Analytics": [
+      "Advanced Excel",
+      "SQL",
+      "Tableau",
+      "Data Analysis",
+      "Business Analysis",
+      "KPI Reporting"
+    ],
+    "Project Management": [
+      "Resource Allocation",
+      "Scope Management",
+      "Risk Management",
+      "Stakeholder Management",
+      "Cross-Functional Leadership"
+    ],
+    "Technology & AI": [
+      "Python",
+      "R",
+      "C#",
+      "JavaScript",
+      "Git/GitHub",
+      "ChatGPT",
+      "Claude"
+    ]
+  },
+  "softSkills": [
+    "Analytical Problem-Solving",
+    "Strategic Thinking",
+    "Cross-Functional Communication",
+    "Team Leadership",
+    "Decision-Making",
+    "Organization & Prioritization",
+    "Adaptability",
+    "Ownership & Accountability"
+  ],
+  "languages": [
+    "English",
+    "Mongolian"
+  ],
+  "testimonials": [],
+  "testimonialOutreach": [],
+  "involvement": [
+    [
+      "Utah Valley University — e2i",
+      "Senior Project Manager",
+      "Project leadership, client consultation, and cross-functional coordination."
+    ],
+    [
+      "Utah Valley University — FinTech Center",
+      "FinTech Assistant",
+      "Product development, international collaboration, and technology-driven business initiatives."
+    ],
+    [
+      "Snow College Computer Science Club",
+      "Secretary / Executive Member",
+      "Student leadership, organization, and collaboration."
+    ],
+    [
+      "Snow College",
+      "Teaching Assistant — Programming & Web Development",
+      "Mentorship, technical education, and student development."
+    ],
+    [
+      "International Student Orientation",
+      "Orientation Assistant",
+      "Supporting international students and facilitating their transition into college life."
+    ]
+  ],
+  "credentials": [],
+  "interests": [
+    "Alpine skiing",
+    "Entrepreneurship",
+    "Chess and strategic thinking",
+    "International cultures",
+    "Electronic music"
+  ],
+  "testimonialPendingMessage": "Professional testimonials have been requested from my supervisors, Marty and Nicole. Their responses are pending."
+}
